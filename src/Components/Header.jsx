@@ -21,7 +21,7 @@ function Header() {
 
   return (
     <>
-      <header className="fixed top-0 bg-white z-50 p-4">
+      <header className="fixed top-0 bg-white z-50 p-4 w-full">
         <div className="flex justify-between items-center">
           <nav>
             <ul className="flex gap-3">
@@ -102,7 +102,7 @@ function Header() {
 
       <Link to="/">
         <div
-          className={`flex justify-center py-4 cursor-pointer transition-all duration-300 hover:scale-[1.2] ${
+          className={`mt-20 flex justify-center py-4 cursor-pointer transition-all duration-300 hover:scale-[1.2] ${
             isScrolled
               ? "opacity-0 -translate-y-4 pointer-events-none"
               : "opacity-100 translate-y-0"

@@ -1,7 +1,4 @@
 import { Link } from "react-router-dom";
-import Header from "../Components/Header";
-import Follow from "../Components/Follow";
-import Footer from "../Components/Footer";
 
 function Shop() {
   const products = [
